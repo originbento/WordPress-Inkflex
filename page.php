@@ -14,6 +14,9 @@
     endwhile;
     endif;
     ?>
+    <!-- admax -->
+<script src="https://adm.shinobi.jp/s/7c936d0f0d8cacd71d70a6522cb51d55"></script>
+<!-- admax -->
       </section>
   <?php get_sidebar(); ?>
 <?php get_footer(); ?>
